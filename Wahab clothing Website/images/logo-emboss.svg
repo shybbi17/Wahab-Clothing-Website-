@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" fill="none" role="img" aria-label="WAHAB emboss mark — single colour">
+  <!-- Single-colour version (currentColor) for leather embossing, foil stamping and woven labels -->
+  <g color="#C5A46D" stroke="currentColor">
+    <g transform="translate(8 6) scale(0.8)">
+      <path d="M60 6 L108 22 V68 C108 102 84 126 60 136 C36 126 12 102 12 68 V22 Z" stroke-width="4"/>
+      <path d="M32 46 L47 100" stroke-width="8"/>
+      <path d="M47 100 L60 62" stroke-width="3"/>
+      <path d="M60 62 L73 100" stroke-width="8"/>
+      <path d="M73 100 L88 46" stroke-width="3"/>
+      <path d="M22 46 H42 M78 46 H98" stroke-width="3"/>
+    </g>
+    <text x="118" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="9" fill="currentColor" stroke="none">WAHAB</text>
+    <path d="M118 82 H284" stroke-width="1"/>
+  </g>
+</svg>

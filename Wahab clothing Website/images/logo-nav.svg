@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none" role="img" aria-label="WAHAB">
+  <g transform="translate(2 2) scale(0.36)">
+    <path d="M60 6 L108 22 V68 C108 102 84 126 60 136 C36 126 12 102 12 68 V22 Z" stroke="#C5A46D" stroke-width="6"/>
+    <g stroke="#C5A46D">
+      <path d="M32 46 L47 100" stroke-width="9"/>
+      <path d="M47 100 L60 62" stroke-width="3"/>
+      <path d="M60 62 L73 100" stroke-width="9"/>
+      <path d="M73 100 L88 46" stroke-width="3"/>
+    </g>
+  </g>
+  <text x="52" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="8" fill="#C5A46D">WAHAB</text>
+</svg>
